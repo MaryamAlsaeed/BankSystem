@@ -24,7 +24,9 @@ namespace BankSystem.DbContext
         public DbSet<Customer> Customers => Set<Customer>();
         public DbSet<Account> Accounts => Set<Account>();
         public DbSet<Transaction> Transactions => Set<Transaction>();   
-        public DbSet<CustomerAccount>
+        public DbSet<CustomerAccount> customerAccounts => Set<CustomerAccount>();
+        public DbSet<Manager> Managers => Set<Manager>();
+        public DbSet<Transaction> TransactionTypes => Set<Transaction>();
 
     }
 }

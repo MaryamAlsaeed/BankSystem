@@ -7,7 +7,7 @@ namespace BankSystem.Models
 {
     internal class Account
     {
-        public int AccountNumber { get; set; } //pk
+        public string AccountNumber { get; set; } //pk
         public decimal CurrentBalance { get; set; }
         public AccountType AccountType { get; set; }
         public DateTime OpeningDate { get; set; }

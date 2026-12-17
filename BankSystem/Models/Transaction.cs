@@ -13,7 +13,7 @@ namespace BankSystem.Models
         public TransactionType TransactionType { get; set; }
         public string? Note { get; set; }
 
-        public int AccountNumber { get; set; }
+        public string AccountNumber { get; set; }
         public Account Account { get; set; } = null!;
 
     }

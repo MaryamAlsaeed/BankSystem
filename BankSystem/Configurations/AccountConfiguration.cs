@@ -16,7 +16,7 @@ namespace BankSystem.Configurations
             b.HasKey(a => a.AccountNumber);
             b.Property(a => a.AccountNumber).HasMaxLength(20);
             b.Property(a => a.CurrentBalance).IsRequired();
-            b.Property(a => a.AccountType).IsRequired();
+            b.Property(a => a.AccountType).HasConversion<string>().HasMaxLength(20);
             b.Property(a => a.OpeningDate).IsRequired();
             b.Property(a => a.BranchCode).IsRequired();
 
